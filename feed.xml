@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小西達也 | シンガーソングライター</title>
+    <link>https://gitmrk2k6.github.io/farther-hp</link>
+    <description>シンガーソングライター小西達也の公式ウェブサイト。楽曲、ライブ情報、ブログなどをお届けします。</description>
+    <language>ja</language>
+    <lastBuildDate>Wed, 01 Apr 2026 14:25:13 GMT</lastBuildDate>
+    <atom:link href="https://gitmrk2k6.github.io/farther-hp/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ウェブサイトをリニューアルしました</title>
+      <link>https://gitmrk2k6.github.io/farther-hp/blog/2026-03-08-first-post</link>
+      <guid>https://gitmrk2k6.github.io/farther-hp/blog/2026-03-08-first-post</guid>
+      <pubDate>Sun, 08 Mar 2026 00:00:00 GMT</pubDate>
+      <description>新しいウェブサイトを公開しました。今後はこちらのブログで活動の様子をお届けしていきます。</description>
+    </item>
+  </channel>
+</rss>
