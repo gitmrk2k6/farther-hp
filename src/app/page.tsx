@@ -41,8 +41,19 @@ export default async function Home() {
     pinned: false,
   }));
 
+  // イベント告知（手動）。pinUntil までは最新情報の最上部に固定表示する
+  const eventNews: NewsItem[] = [
+    {
+      date: formatDisplayDate("2026-08-24"),
+      category: "コンサート",
+      title: "小西達也コンサート 2026 in 西脇 Apika（10/4開催）のお知らせ",
+      href: "/events",
+      pinned: "2026-10-04" >= today,
+    },
+  ];
+
   // マージして日付順にソート（固定表示は上部に）
-  const allNews = [...blogNews, ...youtubeNews];
+  const allNews = [...eventNews, ...blogNews, ...youtubeNews];
   allNews.sort((a, b) => {
     // 固定表示を優先
     if (a.pinned && !b.pinned) return -1;
