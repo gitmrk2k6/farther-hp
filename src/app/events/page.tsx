@@ -50,17 +50,17 @@ export default function EventsPage() {
                 {/* チラシ */}
                 <div className="bg-section-alt p-4 sm:p-6 md:p-8 flex items-center justify-center">
                   <a
-                    href={assetPath("/images/concert-nishiwaki-2026.jpg")}
+                    href={assetPath("/images/concert-kamigori-2027.jpg")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full max-w-md group"
                     aria-label="コンサートチラシを拡大表示"
                   >
                     <Image
-                      src={assetPath("/images/concert-nishiwaki-2026.jpg")}
-                      alt="小西達也コンサート 2026 in 西脇 Apika チラシ"
-                      width={920}
-                      height={1301}
+                      src={assetPath("/images/concert-kamigori-2027.jpg")}
+                      alt="小西達也・リピート山中『二人会』フォークコンサート チラシ"
+                      width={1080}
+                      height={1515}
                       className="w-full h-auto rounded-2xl shadow-sm ring-1 ring-black/5 transition-transform duration-300 group-hover:scale-[1.02]"
                     />
                   </a>
@@ -73,17 +73,17 @@ export default function EventsPage() {
                   </span>
 
                   <h4 className="font-serif text-2xl md:text-3xl font-bold leading-snug mb-1">
-                    小西達也コンサート
+                    小西達也・リピート山中
                   </h4>
                   <p className="font-serif text-lg md:text-xl font-bold text-primary mb-6">
-                    2026 in 西脇 Apika
+                    『二人会』フォークコンサート
                   </p>
 
                   {/* 日時・料金 */}
                   <dl className="space-y-4 text-sm md:text-base">
                     <div className="flex gap-3">
                       <dt className="w-16 flex-shrink-0 font-bold text-muted">日程</dt>
-                      <dd className="font-bold">2026年10月4日（日）</dd>
+                      <dd className="font-bold">2027年3月14日（日）</dd>
                     </div>
                     <div className="flex gap-3">
                       <dt className="w-16 flex-shrink-0 font-bold text-muted">時間</dt>
@@ -96,41 +96,30 @@ export default function EventsPage() {
                     <div className="flex gap-3">
                       <dt className="w-16 flex-shrink-0 font-bold text-muted">料金</dt>
                       <dd>
-                        一般 <span className="font-bold">2,000円</span>
+                        前売券 <span className="font-bold">2,000円</span>
                         <span className="mx-2 text-muted">/</span>
-                        中学生以下 <span className="font-bold">1,000円</span>
-                        <span className="block text-xs text-foreground/50 mt-1">
-                          当日精算・全席自由席
-                        </span>
+                        当日券 <span className="font-bold">2,500円</span>
                       </dd>
                     </div>
                     <div className="flex gap-3">
                       <dt className="w-16 flex-shrink-0 font-bold text-muted">会場</dt>
                       <dd>
-                        西脇市立音楽ホール「アピカホール」
+                        上郡町生涯学習センター 大ホール
                         <span className="block text-foreground/60 mt-0.5">
-                          兵庫県西脇市西脇991
+                          兵庫県赤穂郡上郡町上郡459-1
                         </span>
-                        <a
-                          href="tel:0795-23-9000"
-                          className="block text-foreground/60 mt-0.5 hover:text-primary transition-colors"
-                        >
-                          電話 (0795) 23-9000
-                        </a>
+                      </dd>
+                    </div>
+                    <div className="flex gap-3">
+                      <dt className="w-16 flex-shrink-0 font-bold text-muted">主催</dt>
+                      <dd>
+                        上郡この本だいすきの会
+                        <span className="block text-xs text-foreground/50 mt-1">
+                          後援：上郡町教育委員会／上郡ライオンズクラブ／上郡・佐用ロータリークラブ
+                        </span>
                       </dd>
                     </div>
                   </dl>
-
-                  {/* 注意事項 */}
-                  <p className="mt-6 text-sm leading-relaxed text-foreground/70 bg-section-alt rounded-xl p-4">
-                    座席数が少ないため、座席分のチケットを配布いたします。
-                    <br />
-                    チケットをお持ちの方から入場していただきますので、
-                    <br className="hidden sm:inline" />
-                    なるべく事前にお申し込みください。
-                    <br />
-                    料金は当日、受付にて精算していただきます。
-                  </p>
 
                   {/* 問い合わせ・申込 */}
                   <div className="mt-6">
@@ -147,22 +136,13 @@ export default function EventsPage() {
                       >
                         HPのお問い合わせフォームから申し込む
                       </Link>
-                      <div className="grid sm:grid-cols-2 gap-2">
-                        <a
-                          href="tel:090-7884-1024"
-                          className="flex flex-col items-center justify-center border border-primary/30 rounded-full py-2.5 hover:bg-primary/5 transition-colors"
-                        >
-                          <span className="font-bold text-sm">090-7884-1024</span>
-                          <span className="text-xs text-foreground/50">武部</span>
-                        </a>
-                        <a
-                          href="tel:079-235-6185"
-                          className="flex flex-col items-center justify-center border border-primary/30 rounded-full py-2.5 hover:bg-primary/5 transition-colors"
-                        >
-                          <span className="font-bold text-sm">079-235-6185</span>
-                          <span className="text-xs text-foreground/50">小西・FAX可</span>
-                        </a>
-                      </div>
+                      <a
+                        href="tel:079-235-6185"
+                        className="flex flex-col items-center justify-center border border-primary/30 rounded-full py-2.5 hover:bg-primary/5 transition-colors"
+                      >
+                        <span className="font-bold text-sm">079-235-6185</span>
+                        <span className="text-xs text-foreground/50">小西（電話・FAX）</span>
+                      </a>
                     </div>
                   </div>
                 </div>

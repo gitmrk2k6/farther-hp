@@ -44,6 +44,13 @@ export default async function Home() {
   // イベント告知（手動）。pinUntil までは最新情報の最上部に固定表示する
   const eventNews: NewsItem[] = [
     {
+      date: formatDisplayDate("2026-12-07"),
+      category: "コンサート",
+      title: "小西達也・リピート山中『二人会』フォークコンサート（2027/3/14 上郡町）のお知らせ",
+      href: "/events",
+      pinned: "2027-03-14" >= today,
+    },
+    {
       date: formatDisplayDate("2026-08-24"),
       category: "コンサート",
       title: "小西達也コンサート 2026 in 西脇 Apika（10/4開催）のお知らせ",
