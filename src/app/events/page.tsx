@@ -124,10 +124,10 @@ export default function EventsPage() {
                   {/* 問い合わせ・申込 */}
                   <div className="mt-6">
                     <p className="font-bold text-sm mb-3">
-                      お問い合わせ・お申し込み
+                      チケットをご希望の方は
                     </p>
                     <p className="text-xs text-foreground/50 mb-3">
-                      以下のいずれかからお願いいたします。
+                      以下のいずれかからお申し込みください。
                     </p>
                     <div className="space-y-2">
                       <Link

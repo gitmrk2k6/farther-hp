@@ -10,7 +10,7 @@ interface NewsItem {
   date: string;
   category: string;
   title: string;
-  href: string;
+  href?: string;
 }
 
 interface BlogPreview {
@@ -113,13 +113,8 @@ export default function HomeClient({ newsItems, blogPreviews }: HomeClientProps)
               {newsItems.length === 0 ? (
                 <p className="text-center text-muted">最新情報はありません</p>
               ) : (
-                newsItems.map((news, i) => (
-                  <Link
-                    key={i}
-                    href={news.href}
-                    {...(news.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="block bg-card-bg rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow"
-                  >
+                newsItems.map((news, i) => {
+                  const content = (
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
                       <div className="flex items-center gap-3 flex-shrink-0">
                         <span className="text-sm text-muted">{news.date}</span>
@@ -129,8 +124,26 @@ export default function HomeClient({ newsItems, blogPreviews }: HomeClientProps)
                       </div>
                       <h3 className="font-medium text-foreground">{news.title}</h3>
                     </div>
-                  </Link>
-                ))
+                  );
+                  // リンク先なし（終了したイベント告知など）は表記のみ
+                  if (!news.href) {
+                    return (
+                      <div key={i} className="block bg-card-bg rounded-xl p-5 shadow-sm">
+                        {content}
+                      </div>
+                    );
+                  }
+                  return (
+                    <Link
+                      key={i}
+                      href={news.href}
+                      {...(news.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                      className="block bg-card-bg rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow"
+                    >
+                      {content}
+                    </Link>
+                  );
+                })
               )}
             </div>
           </FadeIn>

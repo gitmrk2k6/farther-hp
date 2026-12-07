@@ -6,7 +6,7 @@ interface NewsItem {
   date: string;
   category: string;
   title: string;
-  href: string;
+  href?: string;
   pinned: boolean;
 }
 
@@ -54,7 +54,6 @@ export default async function Home() {
       date: formatDisplayDate("2026-08-24"),
       category: "コンサート",
       title: "小西達也コンサート 2026 in 西脇 Apika（10/4開催）のお知らせ",
-      href: "/events",
       pinned: "2026-10-04" >= today,
     },
   ];
